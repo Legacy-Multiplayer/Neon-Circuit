@@ -1,0 +1,21 @@
+# the requirements: downloaded by hand or with LMP
+/server
+/server.exe
+/THIRD-PARTY-NOTICES.txt
+/addons/*
+!/addons/.gitkeep
+/includes/*
+!/includes/.gitkeep
+
+# made while running
+/cache/
+/resources/data/*
+!/resources/data/.gitkeep
+*.log
+*.dmp
+
+# editors and systems
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

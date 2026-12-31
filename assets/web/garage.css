@@ -1,0 +1,43 @@
+#top { position: absolute; left: 4%; top: 5%; text-shadow: 0 1px 4px #000 }
+#top h1 { font-size: 3.4em; font-style: italic; line-height: .95 }
+#cash { font-size: 1.9em; color: var(--y) }
+#panel {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: #121316f0;
+    border-top: .2em solid var(--y);
+    padding: 1em 4% 1.4em;
+}
+nav { display: flex; gap: .35em; margin-bottom: 1em }
+nav i { flex: 1 }
+.page { min-height: 8.6em; display: flex; flex-wrap: wrap; gap: .5em; align-content: flex-start }
+.page p { width: 100%; margin: .2em 0; color: var(--dim) }
+.page button { min-width: 7em; text-align: left; padding: .6em .8em }
+.page small { display: block; color: var(--dim); margin-top: .2em }
+button.sel small { color: #3d3300 }
+.page .dot { min-width: 0; width: 2.8em; height: 2.8em; padding: 0; border: .2em solid #0000 }
+.page .dot.sel { border-color: var(--y); box-shadow: 0 0 0 .12em #121316 inset }
+#up button { flex: 1; padding: .9em 1em }
+#up b { display: block; font-size: 1.25em }
+#up i {
+    display: inline-block;
+    width: 2em;
+    height: .4em;
+    margin: .6em .25em .2em 0;
+    background: #ffffff26;
+}
+#up i.f { background: var(--y) }
+#pay {
+    position: absolute;
+    right: 4%;
+    bottom: 100%;
+    margin-bottom: 1em;
+    display: flex;
+    align-items: center;
+    gap: 1em;
+}
+#note { text-shadow: 0 1px 4px #000,0 0 2px #000; font-size: 1.1em }
+#buy { font-size: 1.25em; padding: .7em 1.5em }
+#toasts { right: 4%; top: 5% }

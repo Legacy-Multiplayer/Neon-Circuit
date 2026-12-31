@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Neon Circuit</title>
+<link rel="stylesheet" href="common.css">
+<link rel="stylesheet" href="menu.css">
+</head>
+<body>
+<header><h1>Neon <span>Circuit</span></h1><nav><button id="tab_races" class="sel">Races</button><button id="tab_rank">Rankings</button><button id="tab_tasks">Daily tasks</button></nav><span id="who"></span></header>
+<main>
+<section id="races"><div class="col"><h2>Open rooms</h2><div class="list" id="rooms"></div></div><div class="side"><h2>Make your own room</h2><div id="new"></div><button id="create" class="main wide push">Create room</button></div></section>
+<section id="inroom" class="off"><div class="col"><h2 id="rt"></h2><div class="list" id="people"></div></div><div class="side"><h2>Race settings</h2><div id="set"></div><div class="push"><p class="dim" id="hint"></p><button id="start" class="main wide">Start race</button><button id="leave" class="wide">Leave room</button></div></div></section>
+<section id="rank" class="off"><div class="col"><h2>Fastest laps</h2><div class="list"><table id="top"></table></div></div><div class="side"><h2>Online now</h2><table id="online"></table></div></section>
+<section id="tasks" class="off"><div class="col"><h2>Daily tasks</h2><div id="tl"></div><p class="none">You get three new tasks every day. Log in every day for a bigger login bonus.</p></div></section>
+</main>
+<footer><button id="quick" class="main">Quick race</button><button id="garage">Garage</button><button id="drive">Free drive</button><span id="say"></span><button id="close">Close (M)</button></footer>
+<div id="toasts"></div>
+<script src="common.js"></script>
+<script src="menu.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "platform": "both",
+  "organization": "Legacy-Multiplayer",
+  "dependencies": {
+    "legacy-multiplayer/ipl-loader": "1.1.3",
+    "legacy-multiplayer/addon-sqlite": "1.0.1",
+    "legacy-multiplayer/addon-sscanf": "1.0.1"
+  }
+}

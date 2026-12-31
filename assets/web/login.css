@@ -1,0 +1,31 @@
+#cover { position: absolute; inset: 0; background: #121316; transition: opacity .35s }
+#cover.up { opacity: 0 }
+#cover span { position: absolute; right: 5%; bottom: 5%; color: var(--dim); font-size: 1.2em }
+#shade {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg,#121316 0 32%,#121316b0 48%,#12131600 72%);
+}
+#box { position: absolute; left: 8%; top: 50%; transform: translateY(-50%); width: 25em }
+h1 { font-size: 4.6em; line-height: .9; font-style: italic }
+h1 span { color: var(--y); display: block }
+.road {
+    height: .35em;
+    margin: 1.3em 0;
+    background: repeating-linear-gradient(90deg,var(--y) 0 2.4em,transparent 2.4em 4em);
+}
+label { display: block; margin: .9em 0 .3em; color: var(--dim) }
+input {
+    width: 100%;
+    font: inherit;
+    font-size: 1.2em;
+    color: #fff;
+    background: #292c32;
+    border: 2px solid #4a4e58;
+    border-radius: .2em;
+    padding: .5em .6em;
+}
+input:focus { outline: 0; border-color: var(--y) }
+button { width: 100%; margin-top: 1.1em; font-size: 1.15em; padding: .7em }
+#say { min-height: 1.4em; margin-top: .7em; color: var(--r) }
+p { margin: .4em 0; font-size: 1.1em }

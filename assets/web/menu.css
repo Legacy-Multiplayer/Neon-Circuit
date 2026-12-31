@@ -1,0 +1,60 @@
+body { background: #121316e0; display: flex; flex-direction: column; padding: 4vh 5vw }
+header {
+    display: flex;
+    align-items: flex-end;
+    gap: 2.5em;
+    border-bottom: .2em solid var(--y);
+    padding-bottom: .7em;
+}
+header h1 { font-size: 2.6em; line-height: .9; font-style: italic }
+header h1 span { color: var(--y) }
+nav { display: flex; gap: .4em; flex: 1 }
+#who { color: var(--dim) }
+main { flex: 1; min-height: 0; display: flex; gap: 2.2em; padding: 1.5em 0 }
+main>section { display: flex; gap: 2.2em; width: 100%; min-height: 0 }
+.col { flex: 1.55; min-width: 0; display: flex; flex-direction: column }
+.side {
+    flex: 1;
+    background: var(--panel);
+    border-radius: .3em;
+    padding: 1.2em 1.3em;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+}
+h2 { font-size: 1.6em; margin-bottom: .6em }
+.list { overflow-y: auto; flex: 1 }
+.room {
+    display: flex;
+    align-items: center;
+    gap: 1.1em;
+    padding: .75em .3em;
+    border-bottom: 1px solid var(--line);
+}
+.room .no { font-size: 1.9em; width: 1.2em; color: var(--y) }
+.room .t { flex: 1; min-width: 0 }
+.room small, .dim { color: var(--dim) }
+.Easy { color: var(--g) }
+.Medium { color: var(--y) }
+.Hard { color: var(--r) }
+.none { color: var(--dim); font-size: 1.15em; padding: 1em 0; max-width: 30em; line-height: 1.5 }
+.opt { margin-bottom: .95em }
+.opt p { margin: 0 0 .35em; color: var(--dim) }
+.opt div { display: flex; flex-wrap: wrap; gap: .35em }
+.opt button { padding: .4em .8em }
+.fixed button:not(.sel) { display: none }
+.fixed button { pointer-events: none }
+.wide { width: 100%; font-size: 1.15em; padding: .75em; margin-top: .5em }
+.push { margin-top: auto }
+footer { display: flex; gap: .6em; align-items: center }
+footer #quick { font-size: 1.25em; padding: .65em 1.5em }
+footer span { flex: 1; color: var(--r); text-align: right; padding-right: 1em }
+table { width: 100%; border-collapse: collapse; font-size: 1.1em }
+td { padding: .5em .6em .5em 0; border-bottom: 1px solid var(--line) }
+td:first-child { color: var(--y); width: 2.4em }
+.task { padding: .9em 0; border-bottom: 1px solid var(--line); font-size: 1.15em }
+.task div { display: flex; justify-content: space-between }
+.bar { height: .4em; background: #ffffff1f; margin-top: .5em }
+.bar i { display: block; height: 100%; background: var(--y) }
+#toasts { left: 5vw; bottom: 14% }
+#toasts p { background: #292c32 }

@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.dff binary
+*.txd binary
+*.col binary
+*.ifp binary
+*.ogg binary
+*.png binary
+*.jpg binary
+*.collision binary

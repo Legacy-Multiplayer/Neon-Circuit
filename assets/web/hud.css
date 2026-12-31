@@ -1,0 +1,123 @@
+body { text-shadow: 0 1px 3px #000,0 0 2px #000a }
+.a { position: absolute }
+.k { color: #d3d5da }
+#lobby {
+    left: 50%;
+    top: 5%;
+    transform: translateX(-50%);
+    background: var(--y);
+    color: #121316;
+    text-shadow: none;
+    font-weight: 700;
+    padding: .5em 1.2em;
+}
+#pos { left: 3%; top: 4%; display: flex; align-items: flex-end; gap: 1.6em }
+#place { font-size: 1.6em }
+#place b { font-size: 3.6em; line-height: .8; font-style: italic; color: var(--y) }
+#pos div { line-height: 1.3 }
+#pos .v { font-size: 1.7em }
+#order { left: 3%; top: 21%; font-size: 1.1em }
+#order div { display: flex; gap: .7em; padding: .14em .5em; border-left: .2em solid #0000 }
+#order .me { border-color: var(--y); background: #121316b0 }
+#order span:first-child { width: 1.2em }
+#order .x { margin-left: auto; padding-left: 1em }
+#speed { right: 3%; bottom: 4%; width: 13em; height: 13em }
+#speed svg { width: 100%; height: 100%; overflow: visible }
+#speed div { position: absolute; left: 0; right: 0; top: 33%; text-align: center }
+#speed b { font-size: 4.6em; line-height: .9; display: block }
+#turbo { right: 3%; bottom: 1.8%; width: 13em; text-align: center }
+.bar { height: .35em; background: #00000080 }
+.bar i { display: block; height: 100%; background: var(--y); width: 0 }
+#mid {
+    left: 0;
+    right: 0;
+    top: 24%;
+    text-align: center;
+    font-size: 8em;
+    font-style: italic;
+    line-height: 1;
+}
+#mid.small { font-size: 3.4em }
+#sub { left: 0; right: 0; top: 32%; text-align: center; font-size: 1.25em }
+#me { right: 3%; top: 4%; width: 19em }
+#me .n { font-size: 1.9em }
+#me .m { font-size: 2.3em; color: var(--y); line-height: 1.1 }
+#me .bar { margin: .4em 0 .7em }
+#tasks p { margin: .25em 0; display: flex; justify-content: space-between }
+#tasks .ok { color: var(--g) }
+#keys { right: 3%; bottom: 4%; text-align: right; line-height: 2 }
+#leave { left: 19em; bottom: 4% }
+#keys b, #leave b {
+    display: inline-block;
+    min-width: 1.7em;
+    text-align: center;
+    background: #f4f4f0;
+    color: #121316;
+    text-shadow: none;
+    border-radius: .2em;
+    margin-left: .5em;
+    line-height: 1.6;
+}
+#drift { left: 0; right: 0; bottom: 19%; text-align: center }
+#drift b { font-size: 3.6em; font-style: italic }
+#drift span { font-size: 2em; color: var(--y); margin-left: .4em }
+#res {
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+    width: 46em;
+    background: #121316f2;
+    border-top: .25em solid var(--y);
+    padding: 1.5em 2em;
+    text-shadow: none;
+}
+#res h1 { font-size: 2.4em; font-style: italic; margin-bottom: .4em }
+table { width: 100%; border-collapse: collapse; font-size: 1.1em }
+td, th { text-align: left; padding: .45em .6em; border-bottom: 1px solid var(--line) }
+th { color: var(--dim); font-weight: 400 }
+tr.me td { background: var(--y); color: #121316 }
+#toasts { right: 3%; bottom: 55%; width: auto; max-width: 34em }
+#toasts p { width: fit-content; margin-left: auto }
+body.cov>* { display: none!important }
+#map {
+    left: 3%;
+    bottom: 4%;
+    width: 14em;
+    height: 14em;
+    border-radius: 50%;
+    overflow: hidden;
+    border: .2em solid #121316;
+}
+#map canvas { width: 100%; height: 100%; display: block }
+#tab {
+    z-index: 10;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+    width: 64em;
+    max-width: 92%;
+    max-height: 90%;
+    background: #121316fa;
+    border-top: .25em solid var(--y);
+    padding: 1.3em 1.8em;
+    text-shadow: none;
+    display: flex;
+    gap: 2em;
+}
+#tab h1 { font-size: 2.2em; font-style: italic; margin-bottom: .3em }
+#tab h1 span { color: var(--y) }
+#tab .l { flex: 1; min-width: 0 }
+#tab .r { width: 21em }
+#tab td, #tab th { padding: .36em .5em .36em 0; white-space: nowrap }
+#tab td:first-child { padding-left: .5em }
+#big { width: 21em; height: 15.4em; display: block }
+#tab .r p { margin: .35em 0; display: flex; justify-content: space-between; color: var(--dim) }
+#tab .r p b { color: #f4f4f0; font-weight: 400 }
+#tab i.d {
+    display: inline-block;
+    width: .7em;
+    height: .7em;
+    border-radius: 50%;
+    margin-right: .4em;
+}
+#leg { display: flex; gap: 1.2em; margin: .5em 0 1em }

@@ -1,0 +1,50 @@
+// setup.json is automatically generated. Configure your server using the Settings page.
+{
+    "server": {
+        "lanmode": false,
+        "maxplayers": 50,
+        "port": 7777,
+        "hostname": "Neon Circuit",
+        "password": "",
+        "description": "Night street racing with your own car, against players and bots",
+        "maxplayerperip": 3,
+        "chatlogging": true,
+        "announce_server": false
+    },
+    "asset": {
+        "cdn": "",
+        "http": true,
+        "http_port": 0,
+        "http_threads": 4,
+        "public_address": ""
+    },
+    "rates": {
+        "onfoot": 40,
+        "incar": 40,
+        "weapon": 40,
+        "stream_rate": 100,
+        "stream_distance": 300.0
+    },
+    "sync": {
+        "adaptive": true,
+        "buffer_min": 20,
+        "buffer_max": 250,
+        "vehicle": {
+            "driver_idle_interval": 100,
+            "unoccupied_interval": 40,
+            "unoccupied_idle_interval": 1000,
+            "unoccupied_range": 200.0,
+            "authority_hold": 1500,
+            "loss_tolerance": 1,
+            "extrapolation_limit": 100,
+            "smoothing_time": 100,
+            "snap_distance": 12.0,
+            "impact_velocity": 0.05000000074505806,
+            "contact_authority": true,
+            "extrapolation_percent": 0,
+            "debug": false
+        }
+    },
+    "main": "main",
+    "scripts": []
+}

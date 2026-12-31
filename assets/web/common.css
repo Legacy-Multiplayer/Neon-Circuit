@@ -1,0 +1,56 @@
+/* Shared by every page: colours, type, buttons and the short messages. */
+* { box-sizing: border-box }
+html, body {
+    margin: 0;
+    height: 100%;
+    background: transparent;
+    overflow: hidden;
+    color: #f4f4f0;
+    font-family: "Bahnschrift SemiCondensed","Bahnschrift","Segoe UI",sans-serif;
+    font-size: clamp(12px,1.95vh,28px);
+}
+:root {
+    --ink: #121316;
+    --panel: #1b1d21;
+    --line: #363941;
+    --dim: #a5a8b0;
+    --y: #ffd21f;
+    --r: #ff5a4d;
+    --g: #4cd97b;
+}
+h1, h2, .num {
+    font-family: "Bahnschrift Condensed","Bahnschrift","Arial Narrow",sans-serif;
+    font-weight: 700;
+    margin: 0;
+}
+.num { font-variant-numeric: tabular-nums }
+button {
+    font: inherit;
+    color: #f4f4f0;
+    background: #292c32;
+    border: 0;
+    border-radius: .2em;
+    padding: .5em .9em;
+    cursor: pointer;
+}
+button * { pointer-events: none }
+button:hover { background: #383c45 }
+button:focus-visible { outline: 2px solid #fff }
+button:disabled { opacity: .35; cursor: default }
+button.sel { background: var(--y); color: #121316 }
+button.main { background: var(--y); color: #121316; font-weight: 700 }
+button.main:hover { background: #ffe066 }
+.off { display: none!important }
+::-webkit-scrollbar { width: 8px }
+::-webkit-scrollbar-thumb { background: #4a4e58; border-radius: 4px }
+
+#toasts { position: absolute; z-index: 9; pointer-events: none; width: 21em }
+#toasts p {
+    margin: 0 0 .35em;
+    padding: .5em .8em;
+    background: #121316e6;
+    border-left: .25em solid var(--y);
+    text-shadow: none;
+    line-height: 1.3;
+    transition: opacity .4s;
+}
